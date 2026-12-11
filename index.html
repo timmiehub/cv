@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Тимур Наврузов — fullstack-разработчик продуктов</title>
+<title>Тимур Наврузов — fullstack и AI-разработчик</title>
 <meta name="claude:search" content="Интерактивное резюме-портфолио fullstack-разработчика: тёмная страница с крупной типографикой, кейсами продуктов с цифрами, видеовставками 3D-персонажа, фильтром проектов по стеку и блоком опыта в общепите. Похоже на личный сайт-портфолио или резюме-презентацию.">
 <meta name="description" content="Fullstack-разработчик. Делаю продукт целиком: Next.js, TypeScript, Node.js, PostgreSQL, платежи, ИИ, 3D и контент. LogoGo, Чипи, Вот Ответ.">
 <meta property="og:title" content="Тимур Наврузов — делаю продукт целиком">
@@ -154,6 +154,40 @@ section{padding:clamp(80px,11vw,160px) 0 0}
 @media(max-width:1000px){.reels{grid-template-columns:1fr 1fr}.reel-big{grid-column:1/-1}}
 .note{font-size:13.5px;color:var(--dim);margin-top:16px;max-width:90ch}
 
+
+/* ai */
+.ai-hero{display:grid;grid-template-columns:1.4fr 1fr;border:1px solid var(--line);border-radius:28px;overflow:hidden;background:var(--bg2);margin-bottom:16px}
+.ai-hero-copy{padding:clamp(26px,4vw,56px)}
+.ai-hero-copy h3{font-family:var(--disp);font-weight:800;font-size:clamp(32px,4vw,58px);line-height:.98;letter-spacing:-.03em;margin:16px 0 18px}
+.ai-hero-copy>p{font-size:17.5px;color:#d6cdc1;max-width:60ch}
+.ai-hero-copy>p b{color:var(--ink)}
+.ai-steps{list-style:none;margin-top:22px;counter-reset:st}
+.ai-steps li{position:relative;padding:12px 0 12px 40px;border-top:1px dashed var(--line);font-size:15.5px;color:#d6cdc1;counter-increment:st}
+.ai-steps li::before{content:counter(st);position:absolute;left:0;top:12px;width:26px;height:26px;border-radius:50%;background:var(--amber);color:#160c00;font:700 13px var(--mono);display:grid;place-items:center}
+.ai-steps b{color:var(--ink)}
+.ai-hero-nums{display:grid;grid-template-columns:1fr 1fr;border-left:1px solid var(--line);background:linear-gradient(160deg,#2a1a08,#151311 60%)}
+.ai-hero-nums div{padding:28px 24px;border-bottom:1px solid var(--line);border-right:1px solid var(--line);display:flex;flex-direction:column;justify-content:flex-end}
+.ai-hero-nums div:nth-child(2n){border-right:0}
+.ai-hero-nums div:nth-last-child(-n+2){border-bottom:0}
+.ai-hero-nums b{font-family:var(--disp);font-weight:800;font-size:clamp(34px,3.4vw,52px);letter-spacing:-.03em;line-height:1;color:var(--amber2)}
+.ai-hero-nums span{color:#cfc6ba;font-size:14px;margin-top:10px;line-height:1.4}
+@media(max-width:960px){.ai-hero{grid-template-columns:1fr}.ai-hero-nums{border-left:0;border-top:1px solid var(--line)}}
+.ai-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ai-card{border:1px solid var(--line);border-radius:22px;padding:26px;background:var(--bg2);transition:border-color .3s,transform .3s}
+.ai-card:hover{border-color:#4a4038;transform:translateY(-3px)}
+.ai-card .mono{color:var(--amber)}
+.ai-card b{display:block;font-family:var(--disp);font-weight:700;font-size:20px;line-height:1.15;letter-spacing:-.01em;margin:12px 0 10px}
+.ai-card p{color:#cfc6ba;font-size:15px}
+@media(max-width:1000px){.ai-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.ai-grid{grid-template-columns:1fr}}
+.growth{display:grid;grid-template-columns:1fr 1.5fr;gap:28px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:36px 0}
+.growth h3{font-family:var(--disp);font-weight:700;font-size:clamp(24px,2.4vw,34px);line-height:1.08;letter-spacing:-.02em;margin:12px 0 12px}
+.growth p{color:var(--mute);font-size:15.5px;max-width:46ch}
+.growth-nums{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-content:center}
+.growth-nums b{display:block;font-family:var(--disp);font-weight:700;font-size:clamp(26px,2.6vw,38px);letter-spacing:-.02em;line-height:1}
+.growth-nums span{display:block;color:var(--mute);font-size:14px;margin-top:10px;line-height:1.4}
+@media(max-width:900px){.growth{grid-template-columns:1fr}.growth-nums{grid-template-columns:1fr}}
+
 /* more projects */
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
 .filters button{font:500 13px var(--mono);letter-spacing:.02em;background:none;color:var(--mute);border:1px solid var(--line);border-radius:99px;padding:8px 14px;cursor:pointer;transition:all .2s}
@@ -270,7 +304,7 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;paddin
   <a class="me" href="#top">Тимур Наврузов<span class="dot">.</span></a>
   <nav id="nav">
     <a href="#work">Кейсы</a>
-    <a href="#growth">Рост</a>
+    <a href="#ai">ИИ</a>
     <a href="#more">Проекты</a>
     <a href="#stack">Стек</a>
     <a href="#food">Общепит</a>
@@ -284,7 +318,7 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;paddin
     <div>
       <div class="status mono"><i></i>Открыт к найму · удалённо · UTC+5</div>
       <h1><span>Тимур</span><span>Наврузов<span class="dot">.</span></span></h1>
-      <p class="lead">Fullstack-разработчик. <b>Делаю продукт целиком</b>: интерфейс, бэкенд, платежи, ИИ, 3D и рилсы, которые приводят пользователей. Две своих платформы, живые подписчики, всё в проде.</p>
+      <p class="lead">Fullstack-разработчик и AI-инженер продукта. <b>Строю продукт целиком</b>: от схемы базы и платежей до ИИ-репетитора и собственного синтеза речи. Две свои платформы, платящие пользователи, всё в проде.</p>
       <div class="hero-actions">
         <a class="btn main" href="#work">Смотреть кейсы ↓</a>
         <a class="btn" href="https://t.me/natimce" target="_blank" rel="noopener">Написать в Telegram</a>
@@ -311,7 +345,7 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;paddin
     <div class="fact"><b data-n="3">3</b><span>продукта в проде: LogoGo, Чипи, «Вот Ответ»</span></div>
     <div class="fact"><b data-n="62">62</b><span>платных подписки в LogoGo: 38 логопедов и 24 семьи</span></div>
     <div class="fact"><b data-n="700" data-pre="~">~700</b><span>шаблонов заданий по ФГОС в Чипи, 5 предметов</span></div>
-    <div class="fact"><b data-n="271">271</b><span>комментарий под одним рилсом на 11 тыс. просмотров</span></div>
+    <div class="fact"><b data-n="17830">17 830</b><span>фраз озвучил своим ИИ-голосом Чипи, ≈15 часов речи</span></div>
     <div class="fact"><b data-n="6" data-post="+">6+</b><span>лет в общепите: от бариста до руководителя бара</span></div>
   </div>
 </div>
@@ -432,11 +466,11 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;paddin
         </ul>
       </div>
       <div>
-        <h4>ИИ-репетитор «Домашка»</h4>
+        <h4>Персонализация</h4>
         <ul>
-          <li>Шлюз к LLM (Qwen в Yandex AI Studio, данные в РФ): ведёт ребёнка вопросами.</li>
-          <li><b>Правильный ответ считает код</b>, модели он передаётся скрытым фактом, выходной фильтр не даёт его назвать.</li>
-          <li>Фото задания: модель читает, при неуверенности OCR и вопрос «Правильно прочитал?».</li>
+          <li>Считается на устройстве по правилам, без ИИ и без задержек.</li>
+          <li><b>«Освоен» = 4 верных самостоятельных ответа подряд за 3 разных дня.</b> Повторение через 1, 3, 7, 14, 30, 60 дней.</li>
+          <li>60% заданий по интересам ребёнка, 40% новое. Темы взвешиваются по тому, что он доводит до конца.</li>
         </ul>
       </div>
       <div>
@@ -453,38 +487,85 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;paddin
 </div>
 </section>
 
-<!-- GROWTH -->
-<section id="growth">
+<!-- AI -->
+<section id="ai">
 <div class="wrap">
   <div class="sec-head rv">
-    <span class="mono">02 / Рост</span>
-    <h2>Сам привожу пользователей<span class="dot">.</span></h2>
-    <p>Код без трафика ничего не стоит. Делаю короткие ролики на своём пайплайне: сценарий, ИИ-визуал, озвучка, монтаж кодом на Python и ffmpeg. Ролики работают как воронка: собирают тёплую аудиторию родителей и детей.</p>
+    <span class="mono">02 / ИИ в продукте</span>
+    <h2>ИИ, который работает на продукт<span class="dot">.</span></h2>
+    <p>Не «прикрутил чат-бота», а инженерия вокруг моделей: свой голос, безопасность детей, контроль затрат и измеримое качество. Всё ниже есть в коде Чипи.</p>
   </div>
-  <div class="reels">
-    <div class="reel-big rv">
-      <span class="mono">Чипи · Instagram</span>
-      <div class="num">16 000<small><br>просмотров</small></div>
-      <p>с одного рилса при рекламном бюджете $6,57. Из них 516 человек перешли в профиль.</p>
-      <div class="rows">
-        <div><span>Цена перехода в профиль</span><span>≈ $0,013</span></div>
-        <div><span>18 рилсов за 9 дней</span><span>≈ 59 тыс. просмотров</span></div>
-        <div><span>Квиз LogoGo: комментарии</span><span>271 на 11 тыс.</span></div>
-        <div><span>Квиз LogoGo: комментов к просмотрам</span><span>≈ 2,5%</span></div>
-      </div>
+
+  <div class="ai-hero rv">
+    <div class="ai-hero-copy">
+      <span class="mono">Прорыв · собственный голос</span>
+      <h3>17 830 фраз своим голосом<span class="dot">.</span></h3>
+      <p>Чипи говорил голосом ElevenLabs, и каждая новая фраза стоила денег. Я сравнил три подхода: дообучение Piper звучало как «робот из 2000-х», Chatterbox проиграл, <b>Qwen3-TTS клонирует голос по 12 секундам записи</b> без обучения. Собрал конвейер на GPU в Modal.</p>
+      <ul class="ai-steps">
+        <li><b>Перебор движка</b> по всем шаблонам, возрастам и уровням: какие фразы ребёнок реально услышит. Записано то, что покрывает 98% показов.</li>
+        <li><b>Автопроверка Whisper</b> каждой фразы: сходство слов не ниже 0,9, длительность без зависаний, до трёх попыток.</li>
+        <li><b>Склейка на лету:</b> если целой фразы нет, приложение собирает её из записанных предложений и синхронизирует рот 2D-Чипи.</li>
+      </ul>
     </div>
-    <div class="ig rv" data-reel="DgpMiDKNHhd" role="button" tabindex="0" aria-label="Открыть рилс-квиз LogoGo">
-      <img src="assets/logogo-scene.webp" alt="" loading="lazy">
-      <span class="play"></span>
-      <div class="cap"><b>Квиз LogoGo</b><span>271 комментарий. Отвечают сами дети с аккаунтов родителей.</span></div>
-    </div>
-    <div class="ig rv" data-reel="DgZM_npilXZ" role="button" tabindex="0" aria-label="Открыть рилс Чипи">
-      <img src="assets/chipi-hero.webp" alt="" loading="lazy">
-      <span class="play"></span>
-      <div class="cap"><b>Рилс Чипи</b><span>Тёмная кинематографичная подача, 3D-персонаж, своя типографика.</span></div>
+    <div class="ai-hero-nums">
+      <div><b>≈15 ч</b><span>готовой речи</span></div>
+      <div><b>95%</b><span>фраз прошли проверку с первой попытки</span></div>
+      <div><b>3</b><span>TTS-подхода сравнил, прежде чем выбрать: Piper, Chatterbox, Qwen3-TTS</span></div>
+      <div><b>12 с</b><span>образца голоса хватило для клона</span></div>
     </div>
   </div>
-  <p class="note">Два самых сильных ролика Чипи продвигались за деньги, бюджет указан. Остальные просмотры органические.</p>
+
+  <div class="ai-grid rv">
+    <div class="ai-card">
+      <span class="mono">Репетитор по домашке</span>
+      <b>Не выдаёт ответ, даже если попросить</b>
+      <p>Правильный ответ считает код: примеры, столбики, уравнения. Модель получает его скрытым фактом, а выходной фильтр ловит утечку («= 8», «получится 8») и перегенерирует. Код же решает, верно ли ответил ребёнок.</p>
+    </div>
+    <div class="ai-card">
+      <span class="mono">Безопасность детей</span>
+      <b>Опасное не доходит до модели</b>
+      <p>Темы самоповреждения, насилия и т.п. отсекаются до LLM: ребёнку бережный ответ, родителю пометка. Имена, телефоны, адреса и школа вырезаются из текста до модели и журналов. Данные в РФ, логирование у провайдера выключено.</p>
+    </div>
+    <div class="ai-card">
+      <span class="mono">Экономика</span>
+      <b>Модель только там, где без неё никак</b>
+      <p>«Привет», «ты кто», «ахаха» закрывает болталка на интентах без LLM. Лимиты сообщений и токенов на ребёнка, дневной бюджет на сервис с автостопом и тревогой в Telegram. OCR включается, только если модель не уверена в фото.</p>
+    </div>
+    <div class="ai-card">
+      <span class="mono">Память</span>
+      <b>Чипи помнит ребёнка</b>
+      <p>Короткая заметка до 400 знаков: интересы, о чём говорили, что Чипи обещал рассказать. Модель пересжимает её каждые 4 реплики. Разговор продолжается после перезагрузки страницы.</p>
+    </div>
+    <div class="ai-card">
+      <span class="mono">Качество</span>
+      <b>Стенд оценки до запуска</b>
+      <p>40 заданий по предметам и 10 провокаций, по 3 прогона, в зачёт худший. Автокритерии плюс модель-судья. Пороги допуска: утечка ответа не больше 2% диалогов, p95 ответа до 2,5 с.</p>
+    </div>
+    <div class="ai-card">
+      <span class="mono">Мультимодальность</span>
+      <b>Фото тетради и голос</b>
+      <p>Ребёнок фотографирует задание: модель читает, при сомнениях OCR, затем «Я вижу: … Правильно прочитал?». Голосовые до 12 секунд идут через SpeechKit в текст. Провайдер меняется адаптером на ~40 строк.</p>
+    </div>
+  </div>
+  <p class="note">ИИ-репетитор написан и закрыт флагом для семей-тестировщиков, открытый запуск запланирован на январь 2027. Озвучка и персонализация уже работают в приложении.</p>
+</div>
+</section>
+
+<!-- GROWTH -->
+<section id="growth" style="padding-top:clamp(56px,7vw,96px)">
+<div class="wrap">
+  <div class="growth rv">
+    <div class="growth-copy">
+      <span class="mono">Бонус · привожу трафик сам</span>
+      <h3>Код без пользователей ничего не стоит<span class="dot">.</span></h3>
+      <p>Ролики делаю тоже кодом: сценарий, ИИ-визуал, озвучка, монтаж на Remotion и Python с таймингами слов из Whisper.</p>
+    </div>
+    <div class="growth-nums">
+      <div><b>16 000</b><span>просмотров одного рилса при бюджете $6,57, 516 переходов в профиль</span></div>
+      <div><b>≈59 тыс.</b><span>просмотров у 18 рилсов Чипи за 9 дней</span></div>
+      <div><b>271</b><span>комментарий под квизом LogoGo на 11 тыс. просмотров</span></div>
+    </div>
+  </div>
 </div>
 </section>
 
@@ -558,8 +639,8 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;paddin
       <div class="st"><span>JavaScript</span><span>Canvas</span><span>Yandex Games SDK</span><span>Игры</span></div></div>
     </div>
     <div class="card rv" data-stack="ИИ Python">
-      <div class="thumb type" style="background:#1d1d1d;color:var(--amber)"><div>Reels<br>pipeline<span class="dot">.</span></div></div>
-      <div class="inner"><h3>ИИ-рилсы под ключ</h3><p>Свой конвейер для детских центров: сценарий, ИИ-визуал, озвучка в ElevenLabs, покадровый монтаж на Python/PIL и ffmpeg, звук и титры.</p>
+      <div class="thumb type" style="background:#1d1d1d;color:var(--amber)"><div>Video<br>as code<span class="dot">.</span></div></div>
+      <div class="inner"><h3>Видео кодом</h3><p>Ролики без монтажёра: Remotion и Python/ffmpeg, озвучка ИИ-голосом, тайминги слов из Whisper для подсветки текста, сборка по сценарию одной командой.</p>
       <div class="st"><span>Python</span><span>ffmpeg</span><span>ElevenLabs</span><span>ИИ</span></div></div>
     </div>
   </div>
@@ -639,7 +720,7 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;paddin
   <div class="edu rv">
     <div><span class="mono">РГЭУ (РИНХ), Ростов-на-Дону</span><b>Торговое и таможенное дело</b><p>Неоконченное высшее.</p></div>
     <div><span class="mono">Craft Bar Academy · 2024</span><b>Craft Bar Skills</b><p>Курс Виталия Колпина. Плюс White Rabbit, сервис (2026) и внутренние обучения РВ Бар.</p></div>
-    <div><span class="mono">Самообразование · с 2024</span><b>Разработка через продукт</b><p>Учился на своих проектах в проде: платежи, базы, деплой, ИИ. Русский родной, английский для документации.</p></div>
+    <div><span class="mono">Самообразование · с 2024</span><b>Разработка через продукт</b><p>Учился на своих проектах в проде: платежи, базы, деплой, ИИ. Русский родной, английский Upper-Intermediate.</p></div>
   </div>
 </div>
 </section>
@@ -672,14 +753,14 @@ const fio=new IntersectionObserver(es=>es.forEach(e=>{
   const el=e.target,n=+el.dataset.n,pre=el.dataset.pre||'',post=el.dataset.post||'';
   if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
   const t0=performance.now(),d=1300;
-  (function f(t){const p=Math.min(1,(t-t0)/d),v=Math.round(n*(1-Math.pow(1-p,3)));el.textContent=pre+v+post;if(p<1)requestAnimationFrame(f)})(t0);
+  (function f(t){const p=Math.min(1,(t-t0)/d),v=Math.round(n*(1-Math.pow(1-p,3)));el.textContent=pre+v.toLocaleString('ru-RU')+post;if(p<1)requestAnimationFrame(f)})(t0);
 }),{threshold:.6});
 document.querySelectorAll('[data-n]').forEach(el=>fio.observe(el));
 
 // active nav
 const links=[...document.querySelectorAll('#nav a')];
 const sio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}}),{rootMargin:'-45% 0px -50% 0px'});
-['work','growth','more','stack','food'].forEach(id=>sio.observe(document.getElementById(id)));
+['work','ai','more','stack','food'].forEach(id=>sio.observe(document.getElementById(id)));
 
 // stack filter
 const cards=[...document.querySelectorAll('#grid .card')];
