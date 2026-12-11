@@ -8,7 +8,8 @@
 <meta name="description" content="Fullstack-разработчик. Делаю продукт целиком: Next.js, TypeScript, Node.js, PostgreSQL, платежи, ИИ, 3D и контент. LogoGo, Чипи, Вот Ответ.">
 <meta property="og:title" content="Тимур Наврузов — делаю продукт целиком">
 <meta property="og:description" content="LogoGo, Чипи, Вот Ответ. Next.js, TypeScript, Node.js, PostgreSQL, ИИ. Плюс 6 лет в общепите.">
-<meta property="og:image" content="assets/og.jpg">
+<meta property="og:image" content="https://tim.nerdstudio.dev/assets/og.jpg">
+<link rel="artifact-thumbnail" href="assets/thumb.jpg">
 <meta name="theme-color" content="#0d0c0b">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d0c0b'/%3E%3Ctext x='14' y='46' font-family='Arial Black,Arial' font-weight='900' font-size='38' fill='%23f3ede4'%3ET%3C/text%3E%3Ccircle cx='48' cy='42' r='6' fill='%23ff9b2f'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -45,13 +46,15 @@ img,video{display:block;max-width:100%}
 @media(max-width:900px){.bar nav{display:none}}
 
 /* hero */
-.hero{min-height:100svh;display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(24px,4vw,64px);align-items:center;padding-top:110px;padding-bottom:60px}
-.hero h1{font-family:var(--disp);font-weight:800;font-size:clamp(52px,9vw,148px);line-height:.92;letter-spacing:-.035em}
+.hero{min-height:100svh;display:grid;grid-template-columns:1fr 1.05fr;column-gap:clamp(24px,4vw,64px);row-gap:8px;align-content:center;align-items:center;padding-top:110px;padding-bottom:60px}
+.hero-name{grid-column:1/-1}
+.hero .wall{margin-top:-40px}
+.hero h1{font-family:var(--disp);font-weight:800;font-size:clamp(48px,10vw,164px);line-height:.92;letter-spacing:-.035em}
 .hero h1>span{display:block}
 .status{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:99px;padding:7px 14px 7px 12px;margin-bottom:34px}
 .status i{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(127,216,166,.6);animation:pulse 2s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 10px rgba(127,216,166,0)}100%{box-shadow:0 0 0 0 rgba(127,216,166,0)}}
-.lead{font-size:clamp(19px,1.7vw,24px);line-height:1.45;max-width:30ch;margin-top:34px;color:#d9d1c6}
+.lead{font-size:clamp(19px,1.7vw,24px);line-height:1.45;max-width:34ch;margin-top:20px;color:#d9d1c6}
 .lead b{color:var(--ink);font-weight:600}
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
 .btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:99px;font:600 15px var(--body);text-decoration:none;border:1px solid var(--line);transition:transform .2s,background .2s,border-color .2s;cursor:pointer;background:none;color:var(--ink)}
@@ -67,7 +70,36 @@ img,video{display:block;max-width:100%}
 .term .ok{color:var(--green)}
 .term .cur{display:inline-block;width:7px;height:14px;background:var(--amber);vertical-align:-2px;animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
-@media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:96px}.hero-stage{aspect-ratio:1/1;max-height:520px}}
+@media(max-width:900px){.hero .wall{margin-top:24px}.hero{grid-template-columns:1fr;padding-top:96px}.hero-stage{aspect-ratio:1/1;max-height:520px}}
+
+
+.wall{position:relative;aspect-ratio:1.2/1;width:100%}
+.scr{position:absolute;border-radius:20px;overflow:hidden;border:1px solid #2f2a25;box-shadow:0 30px 60px -20px rgba(0,0,0,.75);background:#1a1714;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.scr img{width:100%;height:100%;object-fit:cover}
+.scr figcaption{position:absolute;left:12px;bottom:12px;background:rgba(13,12,11,.85);backdrop-filter:blur(10px);border-radius:10px;padding:8px 12px;font-size:12.5px;color:#cfc6ba;line-height:1.3}
+.scr figcaption b{display:block;color:var(--ink);font-size:14px}
+.s1{left:0;top:4%;width:68%;aspect-ratio:3/2;transform:rotate(-2deg);z-index:1}
+.s1 figcaption{top:12px;bottom:auto}
+.s3{right:0;top:0;width:28%;aspect-ratio:3/5;transform:rotate(3deg);z-index:2}
+.s3 img{object-position:top}
+.s2{left:22%;bottom:0;width:70%;aspect-ratio:1190/844;transform:rotate(1deg);z-index:3}
+.s2 img{object-position:top}
+.wall:hover .s1{transform:rotate(-1deg) translateY(-6px)}.wall:hover .s2{transform:rotate(0) translateY(-4px)}.wall:hover .s3{transform:rotate(2deg) translateY(-8px)}
+.wall .term{display:none}
+@media(max-width:900px){.wall{max-width:560px;margin:0 auto}.s3{display:none}.s1{width:80%}.s2{width:84%;left:10%}}
+
+
+.exp{display:grid;grid-template-columns:300px 1fr;gap:clamp(24px,4vw,64px);padding:clamp(48px,6vw,80px) 0 0}
+.exp-h p{color:var(--mute);font-size:15.5px;margin-top:14px;max-width:32ch}
+.exp-l{list-style:none}
+.exp-l li{display:grid;grid-template-columns:170px 1fr;gap:20px;padding:20px 0;border-top:1px solid var(--line)}
+.exp-l li:last-child{border-bottom:1px solid var(--line)}
+.exp-l .when{font-family:var(--mono);font-size:13px;color:var(--mute);padding-top:3px}
+.exp-l b{font-family:var(--disp);font-weight:700;font-size:19px;letter-spacing:-.01em;display:block}
+.exp-l p{color:#cfc6ba;font-size:15.5px;margin-top:6px}
+@media(max-width:900px){.exp{grid-template-columns:1fr}.exp-l li{grid-template-columns:1fr;gap:4px}}
+.tagline{display:flex;flex-wrap:wrap;gap:6px;margin-top:22px}
+.tagline span{font-family:var(--mono);font-size:12px;color:#cfc6ba;border:1px solid var(--line);border-radius:8px;padding:5px 9px}
 
 /* facts */
 .facts{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -283,7 +315,7 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;paddin
 @media print{
   @page{size:A4;margin:14mm}
   body{background:#fff;color:#000;font-size:11pt}
-  body::before,.bar,.hero-stage,.hero-actions,.case-media,.games,.chipi-loop,.split,.ig,.filters,.card .thumb,.status i{display:none!important}
+  body::before,.bar,.wall,.hero-actions,.case-media,.games,.chipi-loop,.split,.ig,.filters,.card .thumb,.status i{display:none!important}
   .rv{opacity:1!important;transform:none!important}
   *{color:#000!important;background:none!important;border-color:#ccc!important;box-shadow:none!important}
   .hero{min-height:0;display:block;padding:0}
@@ -303,6 +335,7 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;paddin
 <header class="bar">
   <a class="me" href="#top">Тимур Наврузов<span class="dot">.</span></a>
   <nav id="nav">
+    <a href="#exp">Опыт</a>
     <a href="#work">Кейсы</a>
     <a href="#ai">ИИ</a>
     <a href="#more">Проекты</a>
@@ -315,26 +348,28 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;paddin
 <main id="top">
 <div class="wrap">
   <div class="hero">
-    <div>
+    <div class="hero-name">
       <div class="status mono"><i></i>Открыт к найму · удалённо · UTC+5</div>
       <h1><span>Тимур</span><span>Наврузов<span class="dot">.</span></span></h1>
+    </div>
+    <div class="hero-copy">
       <p class="lead">Fullstack-разработчик и AI-инженер продукта. <b>Строю продукт целиком</b>: от схемы базы и платежей до ИИ-репетитора и собственного синтеза речи. Две свои платформы, платящие пользователи, всё в проде.</p>
+      <div class="tagline"><span>TypeScript</span><span>React · Next.js</span><span>Node.js · Fastify</span><span>PostgreSQL · Supabase</span><span>LLM · TTS</span><span>Платежи</span></div>
       <div class="hero-actions">
         <a class="btn main" href="#work">Смотреть кейсы ↓</a>
         <a class="btn" href="https://t.me/natimce" target="_blank" rel="noopener">Написать в Telegram</a>
         <button class="btn" onclick="window.print()">Скачать PDF</button>
       </div>
     </div>
-    <div class="hero-stage rv">
-      <img src="assets/chipi-hero.webp" alt="Чипи — 3D-персонаж образовательной платформы, смоделирован в Blender скриптами" fetchpriority="high">
+    <div class="wall rv" aria-label="Продукты Тимура: LogoGo, Чипи, Вот Ответ">
+      <figure class="scr s1"><img src="assets/logogo-scene.webp" alt="LogoGo" fetchpriority="high"><figcaption><b>LogoGo</b>SaaS для логопедов · 62 подписки</figcaption></figure>
+      <figure class="scr s2"><img src="assets/chipi-phones.webp" alt="Экраны Чипи"><figcaption><b>Чипи</b>Обучение 4–10 лет · ИИ-репетитор</figcaption></figure>
+      <figure class="scr s3"><img src="assets/otvety-hub.webp" alt="Вот Ответ"><figcaption><b>Вот Ответ</b>Telegram inline-бот</figcaption></figure>
       <div class="term" aria-hidden="true">
-        <div>$ deploy chipi.kids</div>
-        <div class="ok">✓ tests passed</div>
-        <div class="ok">✓ build 1.8s</div>
+        <div>$ npm run predeploy</div>
+        <div class="ok">✓ engine · 0 failed</div>
+        <div class="ok">✓ playwright · phone + desktop</div>
         <div>→ released<span class="cur"></span></div>
-      </div>
-      <div class="tag">
-        <span class="chip"><span class="mono">Чипи · 3D</span>Персонаж собран в Blender кодом: риг, 6 эмоций, гардероб</span>
       </div>
     </div>
   </div>
@@ -347,6 +382,18 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;paddin
     <div class="fact"><b data-n="700" data-pre="~">~700</b><span>шаблонов заданий по ФГОС в Чипи, 5 предметов</span></div>
     <div class="fact"><b data-n="17830">17 830</b><span>фраз озвучил своим ИИ-голосом Чипи, ≈15 часов речи</span></div>
     <div class="fact"><b data-n="6" data-post="+">6+</b><span>лет в общепите: от бариста до руководителя бара</span></div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="exp rv" id="exp">
+    <div class="exp-h"><span class="mono">Опыт в IT · 2 года</span><p>Две свои платформы с платящими пользователями, коммерческая фронтенд-разработка и набор ботов и мини-аппов в проде.</p></div>
+    <ol class="exp-l">
+      <li><span class="when">2026 — сейчас</span><div><b>Сооснователь, ведущий разработчик · Чипи</b><p>Образовательная платформа 4–10 лет: движок обучения, бэкенд и биллинг, ИИ-репетитор, собственный синтез речи, 3D-персонаж, Android.</p></div></li>
+      <li><span class="when">фев 2026 — сейчас</span><div><b>Fullstack-разработчик, владелец · LogoGo</b><p>SaaS для логопедов и родителей: 47 игр, кабинет специалиста, подписки на ЮKassa, 62 платных подписки.</p></div></li>
+      <li><span class="when">янв 2026 — сейчас</span><div><b>Frontend-разработчик · команда фрилансеров</b><p>Лендинги под ключ, HTML5-игры для Яндекс Игр с рекламой, покупками и SDK, ревью кода.</p></div></li>
+      <li><span class="when">2025 — 2026</span><div><b>Свои Telegram-продукты</b><p>Inline-бот «Вот Ответ», оплата по QR через Payme, мини-апп записи к мастерам, бот-архивариус.</p></div></li>
+    </ol>
   </div>
 </div>
 
@@ -760,7 +807,7 @@ document.querySelectorAll('[data-n]').forEach(el=>fio.observe(el));
 // active nav
 const links=[...document.querySelectorAll('#nav a')];
 const sio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}}),{rootMargin:'-45% 0px -50% 0px'});
-['work','ai','more','stack','food'].forEach(id=>sio.observe(document.getElementById(id)));
+['exp','work','ai','more','stack','food'].forEach(id=>sio.observe(document.getElementById(id)));
 
 // stack filter
 const cards=[...document.querySelectorAll('#grid .card')];
