@@ -1,0 +1,11 @@
+{
+  "format": "chipi-pack@1",
+  "id": "chipi",
+  "version": "1.0.0",
+  "title": "Фирменный Чипи",
+  "items": {
+    "face": {
+      "glasses_s": { "name": "Фирменные очки", "price": 0, "parts": [ { "img": "glasses2.webp", "x": 0, "y": -16, "s": 1.05 } ] }
+    }
+  }
+}
