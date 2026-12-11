@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Тимур Наврузов — fullstack-разработчик продуктов</title>
+<meta name="claude:search" content="Интерактивное резюме-портфолио fullstack-разработчика: тёмная страница с крупной типографикой, кейсами продуктов с цифрами, видеовставками 3D-персонажа, фильтром проектов по стеку и блоком опыта в общепите. Похоже на личный сайт-портфолио или резюме-презентацию.">
+<meta name="description" content="Fullstack-разработчик. Делаю продукт целиком: Next.js, TypeScript, Node.js, PostgreSQL, платежи, ИИ, 3D и контент. LogoGo, Чипи, Вот Ответ.">
+<meta property="og:title" content="Тимур Наврузов — делаю продукт целиком">
+<meta property="og:description" content="LogoGo, Чипи, Вот Ответ. Next.js, TypeScript, Node.js, PostgreSQL, ИИ. Плюс 6 лет в общепите.">
+<meta property="og:image" content="assets/og.jpg">
+<meta name="theme-color" content="#0d0c0b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d0c0b'/%3E%3Ctext x='14' y='46' font-family='Arial Black,Arial' font-weight='900' font-size='38' fill='%23f3ede4'%3ET%3C/text%3E%3Ccircle cx='48' cy='42' r='6' fill='%23ff9b2f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0d0c0b; --bg2:#151311; --line:#2a2622; --ink:#f3ede4; --mute:#9b9288; --dim:#6b645c;
+  --amber:#ff9b2f; --amber2:#ffc46b; --cream:#fcf0e4; --green:#7fd8a6;
+  --r:18px; --pad:clamp(20px,5vw,72px);
+  --disp:'Unbounded',system-ui,sans-serif; --body:'Manrope',system-ui,sans-serif; --mono:'JetBrains Mono',ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--body);overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.05;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit}
+img,video{display:block;max-width:100%}
+::selection{background:var(--amber);color:#000}
+.mono{font-family:var(--mono);font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--mute)}
+.dot{color:var(--amber)}
+.wrap{padding:0 var(--pad);max-width:1440px;margin:0 auto}
+
+/* top bar */
+.bar{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:14px var(--pad);
+  background:linear-gradient(var(--bg) 30%,transparent);font-family:var(--mono);font-size:12.5px;letter-spacing:.04em}
+.bar .me{font-family:var(--disp);font-weight:700;font-size:14px;letter-spacing:0;text-decoration:none}
+.bar nav{display:flex;gap:22px}
+.bar nav a{text-decoration:none;color:var(--mute);text-transform:uppercase;transition:color .2s}
+.bar nav a:hover,.bar nav a.on{color:var(--ink)}
+.bar nav a.on::before{content:"● ";color:var(--amber)}
+.bar .cta{background:var(--ink);color:#000;text-decoration:none;padding:9px 16px;border-radius:99px;font-weight:500;text-transform:uppercase}
+@media(max-width:900px){.bar nav{display:none}}
+
+/* hero */
+.hero{min-height:100svh;display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(24px,4vw,64px);align-items:center;padding-top:110px;padding-bottom:60px}
+.hero h1{font-family:var(--disp);font-weight:800;font-size:clamp(52px,9vw,148px);line-height:.92;letter-spacing:-.035em}
+.hero h1>span{display:block}
+.status{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:99px;padding:7px 14px 7px 12px;margin-bottom:34px}
+.status i{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(127,216,166,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(127,216,166,0)}100%{box-shadow:0 0 0 0 rgba(127,216,166,0)}}
+.lead{font-size:clamp(19px,1.7vw,24px);line-height:1.45;max-width:30ch;margin-top:34px;color:#d9d1c6}
+.lead b{color:var(--ink);font-weight:600}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:99px;font:600 15px var(--body);text-decoration:none;border:1px solid var(--line);transition:transform .2s,background .2s,border-color .2s;cursor:pointer;background:none;color:var(--ink)}
+.btn:hover{transform:translateY(-2px);border-color:var(--mute)}
+.btn.main{background:var(--amber);color:#160c00;border-color:var(--amber)}
+.btn.main:hover{background:var(--amber2)}
+.hero-stage{position:relative;aspect-ratio:4/5;border-radius:28px;overflow:hidden;background:var(--cream)}
+.hero-stage img{width:100%;height:100%;object-fit:cover}
+.hero-stage .tag{position:absolute;left:16px;bottom:16px;right:16px;display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
+.chip{display:inline-block;background:rgba(13,12,11,.78);backdrop-filter:blur(10px);color:var(--ink);border-radius:12px;padding:10px 14px;font-size:14px;line-height:1.35}
+.chip .mono{display:block;font-size:11px;margin-bottom:2px}
+.hero-stage .term{position:absolute;top:16px;right:16px;font-family:var(--mono);font-size:12px;background:rgba(13,12,11,.82);border-radius:12px;padding:12px 14px;color:#cfc6ba;min-width:230px;line-height:1.7}
+.term .ok{color:var(--green)}
+.term .cur{display:inline-block;width:7px;height:14px;background:var(--amber);vertical-align:-2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:96px}.hero-stage{aspect-ratio:1/1;max-height:520px}}
+
+/* facts */
+.facts{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.fact{padding:30px 22px 28px;border-right:1px solid var(--line)}
+.fact:last-child{border-right:0}
+.fact b{display:block;font-family:var(--disp);font-weight:700;font-size:clamp(34px,3.6vw,54px);line-height:1;letter-spacing:-.03em}
+.fact span{display:block;margin-top:12px;color:var(--mute);font-size:14.5px;line-height:1.4}
+@media(max-width:1000px){.facts{grid-template-columns:repeat(2,1fr)}.fact{border-bottom:1px solid var(--line)}.fact:nth-child(2n){border-right:0}.fact:last-child{grid-column:1/-1;border-bottom:0}}
+
+/* sections */
+section{padding:clamp(80px,11vw,160px) 0 0}
+.sec-head{display:grid;grid-template-columns:200px 1fr;gap:24px;margin-bottom:clamp(36px,5vw,64px);align-items:baseline}
+.sec-head h2{font-family:var(--disp);font-weight:800;font-size:clamp(38px,6vw,92px);line-height:.95;letter-spacing:-.03em}
+.sec-head p{grid-column:2;color:var(--mute);max-width:56ch;font-size:18px;margin-top:6px}
+@media(max-width:800px){.sec-head{grid-template-columns:1fr}.sec-head p{grid-column:1}}
+
+/* case */
+.case{border:1px solid var(--line);border-radius:28px;overflow:hidden;background:var(--bg2);margin-bottom:28px}
+.case-top{display:grid;grid-template-columns:1fr 1fr;min-height:560px}
+.case-copy{padding:clamp(26px,4vw,56px);display:flex;flex-direction:column}
+.case-copy h3{font-family:var(--disp);font-weight:800;font-size:clamp(36px,4.6vw,68px);line-height:.95;letter-spacing:-.03em;margin:18px 0 18px}
+.case-copy .what{font-size:19px;line-height:1.5;color:#ddd4c8;max-width:40ch}
+.role{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:auto;padding-top:28px}
+.role div{font-size:14px;color:var(--mute)}
+.role div b{display:block;color:var(--ink);font-weight:600;font-size:15px}
+.case-media{position:relative;overflow:hidden;min-height:340px}
+.case-media>img,.case-media>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+@media(max-width:960px){.case-top{grid-template-columns:1fr}.case-media{min-height:300px;order:-1}}
+.metrics{display:grid;grid-template-columns:repeat(6,1fr);border-top:1px solid var(--line)}
+.metrics div{padding:22px 20px;border-right:1px solid var(--line)}
+.metrics div:last-child{border-right:0}
+.metrics b{display:block;font-family:var(--disp);font-weight:700;font-size:clamp(24px,2.4vw,34px);letter-spacing:-.02em;line-height:1}
+.metrics span{display:block;font-size:13.5px;color:var(--mute);margin-top:8px;line-height:1.35}
+@media(max-width:960px){.metrics{grid-template-columns:repeat(2,1fr)}.metrics div{border-bottom:1px solid var(--line)}.metrics div:nth-child(2n){border-right:0}}
+.case-body{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.case-body>div{padding:clamp(22px,3vw,40px);border-right:1px solid var(--line)}
+.case-body>div:last-child{border-right:0}
+.case-body h4{font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.05em;text-transform:uppercase;color:var(--amber);margin-bottom:16px}
+.case-body ul{list-style:none}
+.case-body li{padding:9px 0;border-bottom:1px dashed var(--line);font-size:15.5px;line-height:1.45;color:#d6cdc1}
+.case-body li:last-child{border-bottom:0}
+.case-body li b{color:var(--ink);font-weight:600}
+@media(max-width:960px){.case-body{grid-template-columns:1fr}.case-body>div{border-right:0;border-bottom:1px solid var(--line)}}
+.stackline{display:flex;flex-wrap:wrap;gap:6px;padding:20px clamp(22px,3vw,40px);border-top:1px solid var(--line)}
+.stackline span{font-family:var(--mono);font-size:12px;border:1px solid var(--line);border-radius:8px;padding:5px 9px;color:#cfc6ba}
+
+/* games strip */
+.games{display:flex;gap:12px;padding:20px clamp(22px,3vw,40px);border-top:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+.games::-webkit-scrollbar{display:none}
+.games img{width:210px;aspect-ratio:16/10;object-fit:cover;border-radius:12px;flex:none;transition:transform .3s}
+.games img:hover{transform:scale(1.04) rotate(-1deg)}
+
+/* chipi bits */
+.chipi-loop{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line)}
+.chipi-loop figure{background:var(--cream);position:relative;border-right:1px solid var(--line)}
+.chipi-loop figure:last-child{border-right:0}
+.chipi-loop video{width:100%;aspect-ratio:4/3;object-fit:contain;background:var(--cream)}
+.chipi-loop figcaption{position:absolute;left:12px;bottom:10px;font-family:var(--mono);font-size:11px;color:#8b6b4d;text-transform:uppercase}
+.split{display:grid;grid-template-columns:1.2fr 1fr;border-top:1px solid var(--line)}
+.split>*{min-height:320px}
+.split img{width:100%;height:100%;object-fit:cover}
+.split video{width:100%;height:100%;object-fit:cover;background:#0e4a37}
+@media(max-width:960px){.split{grid-template-columns:1fr}.chipi-loop{grid-template-columns:repeat(3,1fr)}}
+
+/* reels */
+.reels{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:20px}
+.reel-big{border:1px solid var(--line);border-radius:28px;padding:clamp(24px,3vw,44px);background:var(--bg2);display:flex;flex-direction:column}
+.reel-big .num{font-family:var(--disp);font-weight:800;font-size:clamp(56px,5.6vw,96px);line-height:.9;letter-spacing:-.04em}
+.reel-big .num small{font-size:.4em;color:var(--amber);letter-spacing:0}
+.reel-big p{color:#d6cdc1;margin-top:14px;font-size:17px;max-width:34ch}
+.reel-big .rows{margin-top:auto;padding-top:28px}
+.reel-big .rows div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-top:1px solid var(--line);font-size:15px}
+.reel-big .rows div span:last-child{font-family:var(--mono);color:var(--ink)}
+.reel-big .rows div span:first-child{color:var(--mute)}
+.ig{position:relative;border-radius:28px;overflow:hidden;background:#000;aspect-ratio:9/16;border:1px solid var(--line);cursor:pointer}
+.ig img{width:100%;height:100%;object-fit:cover;opacity:.75;transition:opacity .3s,transform .6s}
+.ig:hover img{opacity:.9;transform:scale(1.03)}
+.ig .cap{position:absolute;left:18px;right:18px;bottom:18px}
+.ig .cap b{display:block;font-family:var(--disp);font-size:24px;line-height:1.05;letter-spacing:-.02em}
+.ig .cap span{display:block;font-size:14px;color:#e8dfd4;margin-top:8px}
+.ig .play{position:absolute;top:18px;left:18px;width:54px;height:54px;border-radius:50%;background:var(--ink);display:grid;place-items:center}
+.ig .play::after{content:"";border-left:16px solid #000;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px}
+.ig iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#fff}
+@media(max-width:1000px){.reels{grid-template-columns:1fr 1fr}.reel-big{grid-column:1/-1}}
+.note{font-size:13.5px;color:var(--dim);margin-top:16px;max-width:90ch}
+
+/* more projects */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.filters button{font:500 13px var(--mono);letter-spacing:.02em;background:none;color:var(--mute);border:1px solid var(--line);border-radius:99px;padding:8px 14px;cursor:pointer;transition:all .2s}
+.filters button:hover{color:var(--ink);border-color:var(--mute)}
+.filters button.on{background:var(--ink);color:#000;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{border:1px solid var(--line);border-radius:22px;background:var(--bg2);overflow:hidden;display:flex;flex-direction:column;transition:opacity .35s,transform .35s,border-color .35s}
+.card.off{opacity:.18;transform:scale(.98)}
+.card.hit{border-color:var(--amber)}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:#1c1916;position:relative}
+.card .thumb img{width:100%;height:100%;object-fit:cover;object-position:top}
+.card .thumb.type{display:grid;place-items:center;font-family:var(--disp);font-weight:800;font-size:44px;letter-spacing:-.03em;color:var(--ink);padding:20px;text-align:center;line-height:1}
+.card .inner{padding:22px;display:flex;flex-direction:column;flex:1}
+.card h3{font-family:var(--disp);font-weight:700;font-size:21px;letter-spacing:-.01em}
+.card p{color:#cfc6ba;font-size:15px;margin-top:8px;line-height:1.5}
+.card .st{display:flex;flex-wrap:wrap;gap:5px;margin-top:auto;padding-top:16px}
+.card .st span{font-family:var(--mono);font-size:11px;color:var(--mute);border:1px solid var(--line);border-radius:6px;padding:3px 7px}
+.card .st span.hl{color:#000;background:var(--amber);border-color:var(--amber)}
+.card a.lnk{font-family:var(--mono);font-size:12px;color:var(--amber);text-decoration:none;margin-top:10px}
+@media(max-width:1000px){.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.grid{grid-template-columns:1fr}}
+
+/* stack table */
+.stack{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.stack>div{padding:26px;border-right:1px solid var(--line)}
+.stack>div:last-child{border-right:0}
+.stack h4{font-family:var(--mono);font-weight:500;font-size:12.5px;text-transform:uppercase;letter-spacing:.05em;color:var(--amber);margin-bottom:14px}
+.stack ul{list-style:none}
+.stack li{font-size:15.5px;padding:5px 0;color:#ddd4c8}
+.stack li small{color:var(--dim);font-size:13px}
+@media(max-width:1000px){.stack{grid-template-columns:1fr 1fr}.stack>div{border-bottom:1px solid var(--line)}.stack>div:nth-child(2n){border-right:0}}
+@media(max-width:560px){.stack{grid-template-columns:1fr}.stack>div{border-right:0}}
+
+/* how */
+.how{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.how div{border-top:2px solid var(--ink);padding-top:20px}
+.how b{display:block;font-family:var(--disp);font-size:20px;font-weight:700;letter-spacing:-.01em;margin:10px 0 10px}
+.how p{color:#cfc6ba;font-size:15.5px}
+@media(max-width:1000px){.how{grid-template-columns:1fr 1fr;row-gap:36px}}
+@media(max-width:560px){.how{grid-template-columns:1fr}}
+
+/* food */
+.food{border-radius:28px;background:var(--cream);color:#1d1712;padding:clamp(28px,5vw,72px);position:relative;overflow:hidden}
+.food .mono{color:#8b6b4d}
+.food h2{font-family:var(--disp);font-weight:800;font-size:clamp(38px,6vw,92px);line-height:.95;letter-spacing:-.03em;margin:14px 0 22px}
+.food .intro{font-size:19px;max-width:52ch;color:#3a2f25}
+.food-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(28px,5vw,72px);margin-top:48px}
+.tl{list-style:none;position:relative}
+.tl li{display:grid;grid-template-columns:150px 1fr;gap:18px;padding:18px 0;border-top:1px solid #e3d2bf}
+.tl li:first-child{border-top:0}
+.tl .when{font-family:var(--mono);font-size:12.5px;color:#8b6b4d;padding-top:4px}
+.tl .when em{display:block;font-style:normal;color:#b08e6c}
+.tl h4{font-family:var(--disp);font-size:19px;font-weight:700;letter-spacing:-.01em}
+.tl h4 small{font-family:var(--body);font-weight:600;font-size:14px;color:#c2600a;margin-left:6px}
+.tl p{font-size:15px;color:#4a3d31;margin-top:4px}
+.tl li.top h4::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:#ff9b2f;margin-right:10px;vertical-align:2px}
+@media(max-width:700px){.tl li{grid-template-columns:1fr;gap:4px}}
+.take{background:#fff7ee;border-radius:20px;padding:28px;align-self:start}
+.take h4{font-family:var(--mono);font-size:12.5px;text-transform:uppercase;letter-spacing:.05em;color:#c2600a;margin-bottom:12px;font-weight:500}
+.take ul{list-style:none}
+.take li{padding:10px 0;border-top:1px dashed #e3d2bf;font-size:15.5px;color:#3a2f25}
+.take li:first-child{border-top:0}
+.take li b{color:#1d1712}
+.take .pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:20px}
+.take .pills span{font-family:var(--mono);font-size:11.5px;border:1px solid #e3d2bf;border-radius:8px;padding:4px 8px;color:#6d5640}
+@media(max-width:960px){.food-grid{grid-template-columns:1fr}}
+
+/* edu */
+.edu{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.edu div{border:1px solid var(--line);border-radius:22px;padding:26px}
+.edu b{display:block;font-family:var(--disp);font-size:18px;font-weight:700;margin:10px 0 6px;letter-spacing:-.01em}
+.edu p{color:#cfc6ba;font-size:15px}
+@media(max-width:900px){.edu{grid-template-columns:1fr}}
+
+/* contact */
+.contact{padding:clamp(90px,12vw,180px) 0 40px}
+.contact h2{font-family:var(--disp);font-weight:800;font-size:clamp(48px,10vw,170px);line-height:.88;letter-spacing:-.045em}
+.links{display:grid;grid-template-columns:repeat(4,1fr);margin-top:56px;border-top:1px solid var(--line)}
+.links a{display:block;padding:26px 0 26px;text-decoration:none;border-right:1px solid var(--line);padding-right:16px;transition:color .2s}
+.links a:last-child{border-right:0}
+.links a:not(:first-child){padding-left:22px}
+.links a b{display:block;font-size:clamp(17px,1.6vw,22px);font-weight:600;margin-top:8px;word-break:break-word}
+.links a:hover b{color:var(--amber)}
+@media(max-width:900px){.links{grid-template-columns:1fr 1fr}.links a{border-bottom:1px solid var(--line)}.links a:nth-child(2n){border-right:0}.links a:nth-child(3){padding-left:0}}
+footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:30px 0 40px;color:var(--dim);font-size:13px;border-top:1px solid var(--line);margin-top:40px}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}*{animation:none!important;scroll-behavior:auto!important}}
+
+/* print = PDF */
+@media print{
+  @page{size:A4;margin:14mm}
+  body{background:#fff;color:#000;font-size:11pt}
+  body::before,.bar,.hero-stage,.hero-actions,.case-media,.games,.chipi-loop,.split,.ig,.filters,.card .thumb,.status i{display:none!important}
+  .rv{opacity:1!important;transform:none!important}
+  *{color:#000!important;background:none!important;border-color:#ccc!important;box-shadow:none!important}
+  .hero{min-height:0;display:block;padding:0}
+  .hero h1{font-size:34pt}
+  section{padding-top:18pt;break-inside:auto}
+  .sec-head h2,.food h2{font-size:22pt}
+  .case,.card,.food,.take,.edu div{break-inside:avoid;border-radius:6px}
+  .case-top{display:block;min-height:0}
+  .reels{display:block}.reel-big{margin-bottom:10pt}
+  .contact{padding-top:20pt}.contact h2{font-size:28pt}
+  .grid{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <a class="me" href="#top">Тимур Наврузов<span class="dot">.</span></a>
+  <nav id="nav">
+    <a href="#work">Кейсы</a>
+    <a href="#growth">Рост</a>
+    <a href="#more">Проекты</a>
+    <a href="#stack">Стек</a>
+    <a href="#food">Общепит</a>
+  </nav>
+  <a class="cta" href="https://t.me/natimce" target="_blank" rel="noopener">Telegram ↗</a>
+</header>
+
+<main id="top">
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <div class="status mono"><i></i>Открыт к найму · удалённо · UTC+5</div>
+      <h1><span>Тимур</span><span>Наврузов<span class="dot">.</span></span></h1>
+      <p class="lead">Fullstack-разработчик. <b>Делаю продукт целиком</b>: интерфейс, бэкенд, платежи, ИИ, 3D и рилсы, которые приводят пользователей. Две своих платформы, живые подписчики, всё в проде.</p>
+      <div class="hero-actions">
+        <a class="btn main" href="#work">Смотреть кейсы ↓</a>
+        <a class="btn" href="https://t.me/natimce" target="_blank" rel="noopener">Написать в Telegram</a>
+        <button class="btn" onclick="window.print()">Скачать PDF</button>
+      </div>
+    </div>
+    <div class="hero-stage rv">
+      <img src="assets/chipi-hero.webp" alt="Чипи — 3D-персонаж образовательной платформы, смоделирован в Blender скриптами" fetchpriority="high">
+      <div class="term" aria-hidden="true">
+        <div>$ deploy chipi.kids</div>
+        <div class="ok">✓ tests passed</div>
+        <div class="ok">✓ build 1.8s</div>
+        <div>→ released<span class="cur"></span></div>
+      </div>
+      <div class="tag">
+        <span class="chip"><span class="mono">Чипи · 3D</span>Персонаж собран в Blender кодом: риг, 6 эмоций, гардероб</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="facts rv">
+    <div class="fact"><b data-n="3">3</b><span>продукта в проде: LogoGo, Чипи, «Вот Ответ»</span></div>
+    <div class="fact"><b data-n="62">62</b><span>платных подписки в LogoGo: 38 логопедов и 24 семьи</span></div>
+    <div class="fact"><b data-n="700" data-pre="~">~700</b><span>шаблонов заданий по ФГОС в Чипи, 5 предметов</span></div>
+    <div class="fact"><b data-n="271">271</b><span>комментарий под одним рилсом на 11 тыс. просмотров</span></div>
+    <div class="fact"><b data-n="6" data-post="+">6+</b><span>лет в общепите: от бариста до руководителя бара</span></div>
+  </div>
+</div>
+
+<!-- CASES -->
+<section id="work">
+<div class="wrap">
+  <div class="sec-head rv">
+    <span class="mono">01 / Кейсы</span>
+    <h2>Свои продукты<span class="dot">.</span></h2>
+    <p>Не учебные проекты. Здесь платят деньги, ломается прод и приходят живые пользователи. Я отвечаю за всё: от схемы базы до текста на кнопке.</p>
+  </div>
+
+  <!-- LogoGo -->
+  <article class="case rv" data-stack="Next.js React TypeScript Supabase PostgreSQL Node.js ЮKassa Telegram Playwright Nginx">
+    <div class="case-top">
+      <div class="case-copy">
+        <span class="mono">logogames.org · 2026 — сейчас</span>
+        <h3>LogoGo<span class="dot">.</span></h3>
+        <p class="what">Платная SaaS для логопедов и родителей: игры на постановку звуков, домашние задания по ссылке и отчёт для логопеда, что ребёнок реально сделал.</p>
+        <div class="role">
+          <div><b>Роль</b>Единственный разработчик и владелец</div>
+          <div><b>Модель</b>B2B2C, подписка</div>
+          <div><b>Деньги</b>≈26 тыс. ₽ в месяц</div>
+        </div>
+      </div>
+      <div class="case-media"><img style="object-position:70% 50%" src="assets/logogo-scene.webp" alt="LogoGo — игры для развития речи" loading="lazy"></div>
+    </div>
+    <div class="metrics">
+      <div><b>47</b><span>игровых модулей на звуки</span></div>
+      <div><b>62</b><span>платных подписки</span></div>
+      <div><b>30</b><span>разделов сайта</span></div>
+      <div><b>38</b><span>API-маршрутов</span></div>
+      <div><b>21</b><span>миграция базы</span></div>
+      <div><b>≈47k</b><span>строк TypeScript</span></div>
+    </div>
+    <div class="games" aria-label="Обложки игр LogoGo">
+      <img src="assets/g-berry-shop-r.webp" alt="Игра «Ягодная лавка», звук Р" loading="lazy">
+      <img src="assets/g-fox-syllable-steps.webp" alt="Игра «Лисьи слоги»" loading="lazy">
+      <img src="assets/g-gift-machine-r.webp" alt="Игра «Автомат с подарками»" loading="lazy">
+      <img src="assets/g-dino-feed-r.webp" alt="Игра «Накорми дино»" loading="lazy">
+      <img src="assets/g-gosha-endings.webp" alt="Игра «Гоша и окончания»" loading="lazy">
+      <img src="assets/g-kapa-prepositions.webp" alt="Игра «Капа и предлоги»" loading="lazy">
+      <img src="assets/g-mermaid-coral-ch.webp" alt="Игра «Коралловый лабиринт», звук Ч" loading="lazy">
+      <img src="assets/g-pirate-chest-zh-sh.webp" alt="Игра «Пиратский сундук», Ж-Ш" loading="lazy">
+    </div>
+    <div class="case-body">
+      <div>
+        <h4>Что построил</h4>
+        <ul>
+          <li><b>Кабинет логопеда:</b> собрал неделю заданий, отправил родителю ссылку, видит % выполнения и последнюю активность.</li>
+          <li><b>Лёгкая CRM:</b> ученики, до 24 профилей детей на аккаунт.</li>
+          <li><b>Подписки и оплата</b> через ЮKassa (карта, СБП), промокоды, пробный период, выдача Premium.</li>
+          <li><b>Вход через VK ID и Яндекс ID</b>, Telegram-бот поддержки на вебхуках.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Продуктовые решения</h4>
+        <ul>
+          <li>Разобрал конкурентов и сменил главного клиента с родителя на <b>логопеда</b>: он приводит семьи сам.</li>
+          <li>Сначала закрыл «слепоту» логопеда после отправки ДЗ, потом наращивал каталог игр.</li>
+          <li>Цены и тарифы под две аудитории: 199 ₽ родителю, 399 ₽ специалисту.</li>
+          <li>Нашёл, что Метрика видела около четверти оплат. В Чипи сразу сделал конверсии с сервера.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Инженерия</h4>
+        <ul>
+          <li>Next.js 15 + React 19, Supabase: Postgres, RLS, миграции.</li>
+          <li>Конвейер игр: пакет → <b>ingest-скрипт</b> → каталог, без ручной вёрстки.</li>
+          <li>Unit-тесты, e2e на Playwright, smoke-проверки прода и инфраструктуры.</li>
+          <li>Переезд с Cloudflare Workers на VPS: Nginx, PM2, бэкапы базы, деплой одной командой.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="stackline"><span>Next.js 15</span><span>React 19</span><span>TypeScript</span><span>Supabase</span><span>PostgreSQL</span><span>RLS</span><span>ЮKassa</span><span>VK ID</span><span>Яндекс ID</span><span>Telegram Bot API</span><span>Playwright</span><span>Яндекс.Метрика</span><span>Nginx</span><span>PM2</span><span>Timeweb VPS</span></div>
+  </article>
+
+  <!-- Chipi -->
+  <article class="case rv" data-stack="Node.js TypeScript PostgreSQL Fastify Blender ИИ Playwright Android ElevenLabs ЮKassa">
+    <div class="case-top">
+      <div class="case-media" style="background:#1a1430"><img src="assets/chipi-wide.webp" alt="Чипи на сцене — 3D-рендер" loading="lazy"></div>
+      <div class="case-copy">
+        <span class="mono">chipi.kids · сооснователь · 2026</span>
+        <h3>Чипи<span class="dot">.</span></h3>
+        <p class="what">Платформа для детей 4–10 лет: занятие дня на 15 минут с персонажем Чипи, пять предметов, адаптивная программа и ИИ-репетитор по домашке, который не выдаёт готовый ответ.</p>
+        <div class="role">
+          <div><b>Роль</b>Продукт, вся разработка, 3D, контент</div>
+          <div><b>Платформы</b>Веб, PWA, Android (RuStore)</div>
+          <div><b>Команда</b>Я и партнёр</div>
+        </div>
+      </div>
+    </div>
+    <div class="metrics">
+      <div><b>~700</b><span>шаблонов заданий по ФГОС</span></div>
+      <div><b>5</b><span>предметов: математика, чтение, логика, английский, мир</span></div>
+      <div><b>1/3/7/21</b><span>дней: интервальное повторение</span></div>
+      <div><b>~13k</b><span>полигонов в 3D-персонаже</span></div>
+      <div><b>40</b><span>озвученных фраз Чипи</span></div>
+      <div><b>3</b><span>ребёнка на одну подписку</span></div>
+    </div>
+    <div class="chipi-loop">
+      <figure><video src="assets/chipi-wave.mp4" poster="assets/chipi-wave.jpg" muted loop playsinline autoplay preload="none"></video><figcaption>wave</figcaption></figure>
+      <figure><video src="assets/chipi-joy.mp4" muted loop playsinline autoplay preload="none"></video><figcaption>joy</figcaption></figure>
+      <figure><video src="assets/chipi-idle.mp4" muted loop playsinline autoplay preload="none"></video><figcaption>idle</figcaption></figure>
+    </div>
+    <div class="split">
+      <img src="assets/chipi-lessons.webp" alt="Экраны занятия Чипи: повторение, новое, тренировка, финиш" loading="lazy">
+      <video src="assets/chest.mp4" poster="assets/chest.jpg" muted loop playsinline autoplay preload="none" aria-label="Анимация открытия сундука в мета-игре"></video>
+    </div>
+    <div class="case-body">
+      <div>
+        <h4>Движок обучения</h4>
+        <ul>
+          <li>Единый «бланк» задания: навык, сложность, проверка, <b>библиотека типичных ошибок</b>.</li>
+          <li>Модель ученика: знакомится → тренируется → освоен → пора повторить. Освоение только по доказательствам, не по подсказкам.</li>
+          <li>Разбор ошибок скриптом: классификатор ставит метку, ребёнку уходит точечная тренировка.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>ИИ-репетитор «Домашка»</h4>
+        <ul>
+          <li>Шлюз к LLM (Qwen в Yandex AI Studio, данные в РФ): ведёт ребёнка вопросами.</li>
+          <li><b>Правильный ответ считает код</b>, модели он передаётся скрытым фактом, выходной фильтр не даёт его назвать.</li>
+          <li>Фото задания: модель читает, при неуверенности OCR и вопрос «Правильно прочитал?».</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Бэкенд и релизы</h4>
+        <ul>
+          <li>Node 24 + TypeScript, Fastify 5, PostgreSQL 17. Три зависимости в рантайме.</li>
+          <li>Биллинг как конечный автомат: пробный период, вебхуки с защитой от повторов, ретраи, чеки самозанятого.</li>
+          <li>Тесты на PGlite (настоящий Postgres в WASM), Playwright на телефоне и десктопе, smoke после выкладки. Сборка Android в GitHub Actions.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="stackline"><span>Node.js 24</span><span>TypeScript</span><span>Fastify 5</span><span>PostgreSQL 17</span><span>PGlite</span><span>Caddy</span><span>PWA</span><span>Android / RuStore</span><span>GitHub Actions</span><span>Playwright</span><span>Blender + Python</span><span>LLM gateway</span><span>Yandex AI Studio</span><span>ElevenLabs</span><span>ЮKassa</span><span>lava.top</span></div>
+  </article>
+</div>
+</section>
+
+<!-- GROWTH -->
+<section id="growth">
+<div class="wrap">
+  <div class="sec-head rv">
+    <span class="mono">02 / Рост</span>
+    <h2>Сам привожу пользователей<span class="dot">.</span></h2>
+    <p>Код без трафика ничего не стоит. Делаю короткие ролики на своём пайплайне: сценарий, ИИ-визуал, озвучка, монтаж кодом на Python и ffmpeg. Ролики работают как воронка: собирают тёплую аудиторию родителей и детей.</p>
+  </div>
+  <div class="reels">
+    <div class="reel-big rv">
+      <span class="mono">Чипи · Instagram</span>
+      <div class="num">16 000<small><br>просмотров</small></div>
+      <p>с одного рилса при рекламном бюджете $6,57. Из них 516 человек перешли в профиль.</p>
+      <div class="rows">
+        <div><span>Цена перехода в профиль</span><span>≈ $0,013</span></div>
+        <div><span>18 рилсов за 9 дней</span><span>≈ 59 тыс. просмотров</span></div>
+        <div><span>Квиз LogoGo: комментарии</span><span>271 на 11 тыс.</span></div>
+        <div><span>Квиз LogoGo: комментов к просмотрам</span><span>≈ 2,5%</span></div>
+      </div>
+    </div>
+    <div class="ig rv" data-reel="DgpMiDKNHhd" role="button" tabindex="0" aria-label="Открыть рилс-квиз LogoGo">
+      <img src="assets/logogo-scene.webp" alt="" loading="lazy">
+      <span class="play"></span>
+      <div class="cap"><b>Квиз LogoGo</b><span>271 комментарий. Отвечают сами дети с аккаунтов родителей.</span></div>
+    </div>
+    <div class="ig rv" data-reel="DgZM_npilXZ" role="button" tabindex="0" aria-label="Открыть рилс Чипи">
+      <img src="assets/chipi-hero.webp" alt="" loading="lazy">
+      <span class="play"></span>
+      <div class="cap"><b>Рилс Чипи</b><span>Тёмная кинематографичная подача, 3D-персонаж, своя типографика.</span></div>
+    </div>
+  </div>
+  <p class="note">Два самых сильных ролика Чипи продвигались за деньги, бюджет указан. Остальные просмотры органические.</p>
+</div>
+</section>
+
+<!-- MORE -->
+<section id="more">
+<div class="wrap">
+  <div class="sec-head rv">
+    <span class="mono">03 / Ещё проекты</span>
+    <h2>Боты, мини-аппы, игры<span class="dot">.</span></h2>
+    <p>Нажми на технологию, чтобы подсветить проекты, где она работает.</p>
+  </div>
+  <div class="filters rv" id="filters">
+    <button class="on" data-f="*">Все</button>
+    <button data-f="TypeScript">TypeScript</button>
+    <button data-f="React">React</button>
+    <button data-f="Next.js">Next.js</button>
+    <button data-f="Node.js">Node.js</button>
+    <button data-f="PostgreSQL">PostgreSQL</button>
+    <button data-f="Supabase">Supabase</button>
+    <button data-f="Telegram">Telegram</button>
+    <button data-f="Python">Python</button>
+    <button data-f="Платежи">Платежи</button>
+    <button data-f="ИИ">ИИ</button>
+    <button data-f="Игры">Игры</button>
+  </div>
+  <div class="grid" id="grid">
+    <div class="card rv" data-stack="Next.js React TypeScript Supabase PostgreSQL Node.js Telegram Платежи Игры">
+      <div class="thumb"><img src="assets/logogo-og.webp" alt="" loading="lazy" style="object-position:left"></div>
+      <div class="inner"><h3>LogoGo</h3><p>SaaS для логопедов: 47 игр, домашние задания, подписки. Подробно выше.</p>
+      <div class="st"><span>Next.js</span><span>React</span><span>TypeScript</span><span>Supabase</span><span>PostgreSQL</span><span>Telegram</span><span>Платежи</span><span>Игры</span></div>
+      <a class="lnk" href="https://logogames.org" target="_blank" rel="noopener">logogames.org ↗</a></div>
+    </div>
+    <div class="card rv" data-stack="Node.js TypeScript PostgreSQL ИИ Платежи Игры">
+      <div class="thumb"><img src="assets/chipi-phones.webp" alt="" loading="lazy"></div>
+      <div class="inner"><h3>Чипи</h3><p>Обучающая платформа 4–10 лет: адаптивные занятия, 3D-персонаж, ИИ-репетитор.</p>
+      <div class="st"><span>Node.js</span><span>TypeScript</span><span>PostgreSQL</span><span>ИИ</span><span>Платежи</span><span>Игры</span></div>
+      <a class="lnk" href="https://chipi.kids" target="_blank" rel="noopener">chipi.kids ↗</a></div>
+    </div>
+    <div class="card rv" data-stack="Telegram Supabase TypeScript Python">
+      <div class="thumb"><img src="assets/otvety-hub.webp" alt="" loading="lazy"></div>
+      <div class="inner"><h3>«Вот Ответ»</h3><p>Inline-бот для Telegram: пишешь @бота в любом чате и отправляешь ответ-карточку. Бот на Supabase Edge Functions на чистом Bot API, статистика и метки источников в SQL, превью генерируются Python-скриптом.</p>
+      <div class="st"><span>Telegram</span><span>Supabase</span><span>TypeScript</span><span>Python</span></div>
+      <a class="lnk" href="https://otvety.nerdstudio.dev" target="_blank" rel="noopener">otvety.nerdstudio.dev ↗</a></div>
+    </div>
+    <div class="card rv" data-stack="Telegram Node.js React Supabase Платежи">
+      <div class="thumb type" style="background:#0b3d33;color:#9ef0c4"><div>QR → <br>оплата<span class="dot">.</span></div></div>
+      <div class="inner"><h3>PayMini UZ</h3><p>Оплата в Telegram для малого бизнеса Узбекистана: владелец показывает QR, клиент платит через Payme. Бот + мини-апп, Merchant API Payme.</p>
+      <div class="st"><span>Telegram</span><span>Node.js</span><span>React</span><span>Supabase</span><span>Платежи</span></div>
+      <a class="lnk" href="https://github.com/timmiehub/paymini-uz" target="_blank" rel="noopener">GitHub ↗</a></div>
+    </div>
+    <div class="card rv" data-stack="Telegram React TypeScript">
+      <div class="thumb type" style="background:#3a1626;color:#ffb3cb"><div>Запись<span class="dot">.</span></div></div>
+      <div class="inner"><h3>Запись в Telegram</h3><p>Мини-апп записи к мастерам: календарь, слоты, кабинет мастера, онбординг бизнеса, ссылка для клиентов.</p>
+      <div class="st"><span>Telegram</span><span>React</span><span>TypeScript</span></div>
+      <a class="lnk" href="https://github.com/timmiehub/telegram-booking" target="_blank" rel="noopener">GitHub ↗</a></div>
+    </div>
+    <div class="card rv" data-stack="React TypeScript">
+      <div class="thumb type" style="background:#13233f;color:#a9c8ff"><div>MAX<br>Chat<span class="dot">.</span></div></div>
+      <div class="inner"><h3>MAX Chat</h3><p>Веб-клиент для мессенджера MAX через GREEN-API: авторизация инстанса, чаты по номеру, статусы сообщений, обработка ошибок.</p>
+      <div class="st"><span>React</span><span>TypeScript</span><span>Vite</span></div>
+      <a class="lnk" href="https://github.com/timmiehub/max-chat-react" target="_blank" rel="noopener">GitHub ↗</a></div>
+    </div>
+    <div class="card rv" data-stack="Python Telegram">
+      <div class="thumb type" style="background:#2b2418;color:#ffd78a"><div>/архив<span class="dot">.</span></div></div>
+      <div class="inner"><h3>Бот-архивариус</h3><p>Telegram-бот для личного архива: папки, фото с текстом, поиск, хэштеги, заметки, экспорт. Docker, деплой на Amvera.</p>
+      <div class="st"><span>Python</span><span>Telegram</span><span>Docker</span></div></div>
+    </div>
+    <div class="card rv" data-stack="Игры">
+      <div class="thumb"><img src="assets/imran.webp" alt="" loading="lazy"></div>
+      <div class="inner"><h3>HTML5-игры</h3><p>Игры под Яндекс Игры: механики, UI, реклама (RV, interstitial, sticky), покупки, Yandex Games SDK, сборки под модерацию. «Ночная смена», CapyPixelRush и другие. На картинке «Пенальти», игра под конкретного ребёнка.</p>
+      <div class="st"><span>JavaScript</span><span>Canvas</span><span>Yandex Games SDK</span><span>Игры</span></div></div>
+    </div>
+    <div class="card rv" data-stack="ИИ Python">
+      <div class="thumb type" style="background:#1d1d1d;color:var(--amber)"><div>Reels<br>pipeline<span class="dot">.</span></div></div>
+      <div class="inner"><h3>ИИ-рилсы под ключ</h3><p>Свой конвейер для детских центров: сценарий, ИИ-визуал, озвучка в ElevenLabs, покадровый монтаж на Python/PIL и ffmpeg, звук и титры.</p>
+      <div class="st"><span>Python</span><span>ffmpeg</span><span>ElevenLabs</span><span>ИИ</span></div></div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- STACK -->
+<section id="stack">
+<div class="wrap">
+  <div class="sec-head rv">
+    <span class="mono">04 / Стек</span>
+    <h2>Чем работаю<span class="dot">.</span></h2>
+    <p>Всё ниже есть в моём коде в проде, не из списка «знакомился».</p>
+  </div>
+  <div class="stack rv">
+    <div><h4>Фронтенд</h4><ul><li>TypeScript, JavaScript</li><li>React 19, Next.js 15</li><li>Vite, PWA</li><li>HTML5, CSS3, адаптив</li><li>Canvas, GSAP <small>игры</small></li><li>Telegram Mini Apps</li></ul></div>
+    <div><h4>Бэкенд и данные</h4><ul><li>Node.js 24, Fastify 5</li><li>PostgreSQL 17, SQL, миграции</li><li>Supabase: RLS, Auth, Edge Functions</li><li>REST API, вебхуки</li><li>Python</li><li>OAuth: VK ID, Яндекс ID</li></ul></div>
+    <div><h4>Деньги и инфра</h4><ul><li>ЮKassa, Payme, lava.top</li><li>Подписки, ретраи, идемпотентность</li><li>VPS, Nginx, Caddy, PM2, Docker</li><li>GitHub Actions, Android-сборки</li><li>Playwright, node --test, PGlite</li><li>Метрика, серверные конверсии</li></ul></div>
+    <div><h4>ИИ и контент</h4><ul><li>LLM-шлюзы, промпты, фильтры</li><li>Claude Code, ИИ-агенты в разработке</li><li>ElevenLabs: голос, озвучка</li><li>Blender + Python: 3D, риг, анимация</li><li>ffmpeg, PIL: видео кодом</li><li>Генерация картинок и видео</li></ul></div>
+  </div>
+</div>
+</section>
+
+<!-- HOW -->
+<section id="how">
+<div class="wrap">
+  <div class="sec-head rv">
+    <span class="mono">05 / Подход</span>
+    <h2>Как я работаю<span class="dot">.</span></h2>
+  </div>
+  <div class="how rv">
+    <div><span class="mono">01</span><b>Сначала цифра</b><p>Каждое решение записываю с метрикой и датой пересмотра. Журнал решений Чипи больше 120 КБ.</p></div>
+    <div><span class="mono">02</span><b>ИИ как команда</b><p>Агенты пишут код параллельно, я ставлю задачу, ревьюю и проверяю сценарий руками в браузере. Скорость команды, ответственность моя.</p></div>
+    <div><span class="mono">03</span><b>Тесты до выкладки</b><p>Упали тесты, значит релиза нет. После деплоя smoke по живому сайту и откат одной командой.</p></div>
+    <div><span class="mono">04</span><b>До денег</b><p>Фича считается готовой, когда её купили или ей пользуются. Сам веду маркетинг, рилсы и общение с клиентами.</p></div>
+  </div>
+</div>
+</section>
+
+<!-- FOOD -->
+<section id="food">
+<div class="wrap">
+  <div class="food rv">
+    <span class="mono">06 / До кода и параллельно с ним</span>
+    <h2>6 лет за стойкой<span style="color:#ff9b2f">.</span></h2>
+    <p class="intro">С 2020 года в общепите: начал бариста, дорос до старшего бармена и руководителя бара. Отвечал за людей, склад, закупки, меню и кассу в заведениях с большим потоком гостей.</p>
+    <div class="food-grid">
+      <ul class="tl">
+        <li class="top"><div class="when">окт 2025 — сейчас<em>1 год 3 мес</em></div><div><h4>ПУРИ ПУРИ <small>старший бармен</small></h4><p>Руководил барным подразделением: нанимал сотрудников, вёл заявки поставщикам, разрабатывал сезонное меню.</p></div></li>
+        <li><div class="when">апр — май 2026</div><div><h4>Горыныч <small>бармен</small></h4><p>Авторские и сезонные напитки, пары к мясным и печным блюдам, заявки и работа с поставщиками.</p></div></li>
+        <li class="top"><div class="when">июл — окт 2025</div><div><h4>Союз 28 <small>старший бармен</small></h4><p>Работа старшего смены и бар-менеджера: склад и инвентаризации в 1С, приёмка, ротация, кассовая дисциплина, новые рецептуры.</p></div></li>
+        <li><div class="when">апр 2022 — июл 2025<em>3 года 4 мес</em></div><div><h4>Руки Вверх бар <small>бармен</small></h4><p>Большой поток гостей, координация официантов, разработка коктейлей и барной карты, дегустации.</p></div></li>
+        <li><div class="when">мар 2020 — апр 2022<em>2 года 2 мес</em></div><div><h4>ЯпонаHouse <small>бариста</small></h4><p>Кофе, чай, лимонады по ТТК, обслуживание столов, касса и отчётность.</p></div></li>
+      </ul>
+      <div class="take">
+        <h4>Что я забрал оттуда в IT</h4>
+        <ul>
+          <li><b>Не вхожу в запару.</b> Пятничный поток гостей и падение прода решаются одинаково: спокойно и по порядку.</li>
+          <li><b>Считаю деньги.</b> Себестоимость, остатки, заявки и инвентаризации. Понимаю бизнес клиента изнутри.</li>
+          <li><b>Управляю людьми.</b> Нанимал, обучал, вёл смены, разбирал конфликты с гостями.</li>
+          <li><b>Знаю HoReCa изнутри.</b> Готовый человек для продуктов под рестораны, бары и доставку.</li>
+        </ul>
+        <div class="pills"><span>1С</span><span>ЕГАИС</span><span>Честный знак</span><span>Инвентаризация</span><span>Закупки</span><span>Барная карта</span><span>Найм</span><span>Касса</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- EDU -->
+<section id="edu">
+<div class="wrap">
+  <div class="sec-head rv">
+    <span class="mono">07 / Учёба</span>
+    <h2>Образование<span class="dot">.</span></h2>
+  </div>
+  <div class="edu rv">
+    <div><span class="mono">РГЭУ (РИНХ), Ростов-на-Дону</span><b>Торговое и таможенное дело</b><p>Неоконченное высшее.</p></div>
+    <div><span class="mono">Craft Bar Academy · 2024</span><b>Craft Bar Skills</b><p>Курс Виталия Колпина. Плюс White Rabbit, сервис (2026) и внутренние обучения РВ Бар.</p></div>
+    <div><span class="mono">Самообразование · с 2024</span><b>Разработка через продукт</b><p>Учился на своих проектах в проде: платежи, базы, деплой, ИИ. Русский родной, английский для документации.</p></div>
+  </div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<div class="wrap contact" id="contact">
+  <span class="mono">08 / Контакты</span>
+  <h2 class="rv">Давай<br>работать<span class="dot">.</span></h2>
+  <div class="links rv">
+    <a href="https://t.me/natimce" target="_blank" rel="noopener"><span class="mono">Telegram</span><b>@natimce</b></a>
+    <a href="tel:+998940305126"><span class="mono">Телефон</span><b>+998 94 030-51-26</b></a>
+    <a href="mailto:navruzov.tim@mail.ru"><span class="mono">Почта</span><b>navruzov.tim@mail.ru</b></a>
+    <a href="https://github.com/timmiehub" target="_blank" rel="noopener"><span class="mono">GitHub</span><b>timmiehub</b></a>
+  </div>
+  <footer>
+    <span>Тимур Наврузов · гражданство РФ · Узбекистан, удалённо · самозанятый</span>
+    <span>Сделано в <a href="https://nerdstudio.dev">NЁRD</a></span>
+  </footer>
+</div>
+</main>
+
+<script>
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+// count-up facts
+const fio=new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting)return; fio.unobserve(e.target);
+  const el=e.target,n=+el.dataset.n,pre=el.dataset.pre||'',post=el.dataset.post||'';
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  const t0=performance.now(),d=1300;
+  (function f(t){const p=Math.min(1,(t-t0)/d),v=Math.round(n*(1-Math.pow(1-p,3)));el.textContent=pre+v+post;if(p<1)requestAnimationFrame(f)})(t0);
+}),{threshold:.6});
+document.querySelectorAll('[data-n]').forEach(el=>fio.observe(el));
+
+// active nav
+const links=[...document.querySelectorAll('#nav a')];
+const sio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}}),{rootMargin:'-45% 0px -50% 0px'});
+['work','growth','more','stack','food'].forEach(id=>sio.observe(document.getElementById(id)));
+
+// stack filter
+const cards=[...document.querySelectorAll('#grid .card')];
+document.getElementById('filters').addEventListener('click',e=>{
+  const b=e.target.closest('button'); if(!b)return;
+  document.querySelectorAll('#filters button').forEach(x=>x.classList.toggle('on',x===b));
+  const f=b.dataset.f;
+  cards.forEach(c=>{
+    const has=f==='*'||c.dataset.stack.split(' ').includes(f);
+    c.classList.toggle('off',!has); c.classList.toggle('hit',has&&f!=='*');
+    c.querySelectorAll('.st span').forEach(s=>s.classList.toggle('hl',f!=='*'&&s.textContent===f));
+  });
+});
+
+// instagram facade
+document.querySelectorAll('.ig').forEach(el=>{
+  const open=()=>{if(el.querySelector('iframe'))return;const f=document.createElement('iframe');f.src='https://www.instagram.com/reel/'+el.dataset.reel+'/embed/';f.allow='autoplay; encrypted-media';f.loading='lazy';f.title='Рилс в Instagram';el.appendChild(f)};
+  el.addEventListener('click',open); el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}});
+});
+
+// play loops only when visible
+const vio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.preload='auto';v.play().catch(()=>{})}else v.pause()}),{threshold:.2});
+document.querySelectorAll('video').forEach(v=>vio.observe(v));
+</script>
+</body>
+</html>
